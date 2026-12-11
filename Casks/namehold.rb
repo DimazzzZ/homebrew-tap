@@ -1,6 +1,6 @@
 cask "namehold" do
-  version "0.9.0"
-  sha256 "b9a34e94599c48b932452ff4c0d1cc682a5168514feebc7309c3645e6c60c65e"
+  version "0.10.0"
+  sha256 "b82f6ce6aa3ec2bf2e0f2eb62a86163a9a240a11bd81c0d307aac413c716fdf6"
 
   url "https://github.com/DimazzzZ/namehold-wallet/releases/download/v#{version}/Namehold_#{version}_universal.dmg"
   name "Namehold"
